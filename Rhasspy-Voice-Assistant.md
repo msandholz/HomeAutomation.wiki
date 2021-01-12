@@ -1,7 +1,7 @@
 # Docker Container
 > https://hub.docker.com/r/rhasspy/rhasspy
 
-Manually run Rhasspy Docker Container
+Manually run Rhasspy Docker Container:
 ```
 docker run -d -p 12101:12101 \
       --name rhasspy \

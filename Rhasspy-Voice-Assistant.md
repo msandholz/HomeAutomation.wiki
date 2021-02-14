@@ -60,7 +60,15 @@ docker run -d -p 12101:12101 \
      Sub-Gerät #0: subdevice #0
 ``` 
 
-9. Uninstall seeed-voicecard with: `pi@Raspi4:~/seeed-voicecard $ sudo ./uninstall.sh`
+9. Check, if recorder is avbailable: `pi@Raspi4:~ $ arecord --list-devices`
+```
+   **** Liste der Hardware-Geräte (CAPTURE) ****
+   Karte 1: seeed2micvoicec [seeed-2mic-voicecard], Gerät 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 [bcm2835-i2s-wm8960-hifi wm8960-hifi-0]
+     Sub-Geräte: 1/1
+     Sub-Gerät #0: subdevice #0
+```
+
+10. Uninstall seeed-voicecard with: `pi@Raspi4:~/seeed-voicecard $ sudo ./uninstall.sh`
 
 
 

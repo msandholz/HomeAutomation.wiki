@@ -31,7 +31,9 @@ docker run -d -p 12101:12101 \
 ```
 
 2. Check, if recorder is avbailable: `pi@Raspi4:~ $ arecord --list-devices`
-`   **** Liste der Hardware-Geräte (CAPTURE) ****`
+```
+   **** Liste der Hardware-Geräte (CAPTURE) ****
+```
 
 3. Install Git: `pi@Raspi4:~ $ sudo apt install git`   
 4. Download Respeaker-driver from Git: `pi@Raspi4:~ $ git clone https://github.com/respeaker/seeed-voicecard`  

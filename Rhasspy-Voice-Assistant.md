@@ -38,8 +38,14 @@ docker run -d -p 12101:12101 \
 3. Install Git: `pi@Raspi4:~ $ sudo apt install git`   
 4. Download Respeaker-driver from Git: `pi@Raspi4:~ $ git clone https://github.com/respeaker/seeed-voicecard`  
 5. Change directory: ´pi@Raspi4:~ $ cd seeed-voicecard`
-6. Install Respeaker-driver: `pi@Raspi4:~/seeed-voicecard $ sudo ./install.sh`
+6. Install Respeaker-driver: `pi@Raspi4:~/seeed-voicecard $ sudo ./install.sh 2mic`
+> If it's not working try: `pi@Raspi4:~/seeed-voicecard $ sudo ./install.sh --compat-kernel`  
+
 7. Reboot Raspberry Pi: ´sudo reboot´ 
+
+
+
+
 
 `git clone https://github.com/respeaker/seeed-voicecard`  
 

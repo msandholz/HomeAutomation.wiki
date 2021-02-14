@@ -41,7 +41,24 @@ docker run -d -p 12101:12101 \
 6. Install Respeaker-driver: `pi@Raspi4:~/seeed-voicecard $ sudo ./install.sh 2mic`
    > If it's not working, try: `pi@Raspi4:~/seeed-voicecard $ sudo ./install.sh --compat-kernel`  
 
-7. Reboot Raspberry Pi: ´sudo reboot´ 
+7. Reboot Raspberry Pi: `sudo reboot`
+8. Check installation: `pi@Raspi4:~ $ aplay --list-devices`
+```
+   **** Liste der Hardware-Geräte (PLAYBACK) ****
+   Karte 0: Headphones [bcm2835 Headphones], Gerät 0: bcm2835 Headphones [bcm2835 Headphones]
+     Sub-Geräte: 8/8
+     Sub-Gerät #0: subdevice #0
+     Sub-Gerät #1: subdevice #1
+     Sub-Gerät #2: subdevice #2
+     Sub-Gerät #3: subdevice #3
+     Sub-Gerät #4: subdevice #4
+     Sub-Gerät #5: subdevice #5
+     Sub-Gerät #6: subdevice #6
+     Sub-Gerät #7: subdevice #7
+   Karte 1: seeed2micvoicec [seeed-2mic-voicecard], Gerät 0: bcm2835-i2s-wm8960-hifi wm8960-hifi-0 [bcm2835-i2s-wm8960-hifi wm8960-hifi-0]
+     Sub-Geräte: 1/1
+     Sub-Gerät #0: subdevice #0
+``` 
 
 
 

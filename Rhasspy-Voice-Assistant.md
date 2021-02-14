@@ -16,7 +16,7 @@ docker run -d -p 12101:12101 \
 
 # Install ReSpeaker
 1. Check if devices are available : ´aplay --list-devices´
-´´´
+```
    **** Liste der Hardware-Geräte (PLAYBACK) ****
    Karte 0: Headphones [bcm2835 Headphones], Gerät 0: bcm2835 Headphones [bcm2835 Headphones]
      Sub-Geräte: 8/8
@@ -28,7 +28,7 @@ docker run -d -p 12101:12101 \
      Sub-Gerät #5: subdevice #5
      Sub-Gerät #6: subdevice #6
      Sub-Gerät #7: subdevice #7
-´´´
+```
 
 2. Check, if recorder is avbailable: `arecord --list-devices`
 ```

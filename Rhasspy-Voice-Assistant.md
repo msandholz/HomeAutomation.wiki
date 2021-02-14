@@ -68,7 +68,7 @@ docker run -d -p 12101:12101 \
      Sub-Gerät #0: subdevice #0
 ```
 
-10: Test, if installation is working with: ` `
+10: Test, if installation is working with: `pi@Raspi4:~ $ arecord -f cd -Dhw:1 | aplay -Dhw:1`
 
 11. Uninstall seeed-voicecard with: `pi@Raspi4:~/seeed-voicecard $ sudo ./uninstall.sh`
 

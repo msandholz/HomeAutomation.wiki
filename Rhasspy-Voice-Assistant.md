@@ -68,7 +68,9 @@ docker run -d -p 12101:12101 \
      Sub-Gerät #0: subdevice #0
 ```
 
-10. Uninstall seeed-voicecard with: `pi@Raspi4:~/seeed-voicecard $ sudo ./uninstall.sh`
+10: Test, if installation is working with: ` `
+
+11. Uninstall seeed-voicecard with: `pi@Raspi4:~/seeed-voicecard $ sudo ./uninstall.sh`
 
 
 
